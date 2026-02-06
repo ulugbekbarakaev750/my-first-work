@@ -1,0 +1,29 @@
+@media (max-width:1200px) {
+    .about__content{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 50px;
+        justify-content: center;
+    }
+
+
+}
+@media (max-width:768px) {
+    .header__content{
+        height: 500px;
+    }
+    .header__title{
+        margin-bottom: 50px;
+        font-size: 25px;
+        color: white;
+        text-align: center;
+    }
+    .container.header__nav-content, .header__list, .work_list, .footer__list{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+
+}
